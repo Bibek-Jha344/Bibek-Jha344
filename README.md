@@ -1,6 +1,6 @@
 <!-- ==================== HEADER BANNER ==================== -->
 <div align="center">
-  <img src="./header.svg" width="100%" alt="Bibek Kumar Jha Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,50:06B6D4,100:10B981&height=220&section=header&text=Bibek%20Kumar%20Jha&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20Full-Stack%20%26amp%3B%20Distributed%20Systems&descAlignY=62&descSize=18&animation=fadeIn" width="100%" alt="Bibek Kumar Jha Banner" />
 </div>
 
 <!-- ==================== ANIMATED TAGLINE ==================== -->
@@ -251,5 +251,5 @@
 
 <!-- ==================== FOOTER BANNER ==================== -->
 <div align="center">
-  <img src="./footer.svg" width="100%" alt="Footer Wave" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,50:06B6D4,100:10B981&height=110&section=footer" width="100%" alt="Footer Wave" />
 </div>
