@@ -1,255 +1,146 @@
-<!-- ==================== HEADER BANNER ==================== -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,50:06B6D4,100:10B981&height=220&section=header&text=Bibek%20Kumar%20Jha&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20Full-Stack%20%26amp%3B%20Distributed%20Systems&descAlignY=62&descSize=18&animation=fadeIn" width="100%" alt="Bibek Kumar Jha Banner" />
-</div>
 
-<!-- ==================== ANIMATED TAGLINE ==================== -->
-<div align="center">
-  <a href="https://your-portfolio-url.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=760&lines=Engineering+High-Concurrency+Backend+Architectures;Designing+Resilient+REST+APIs+%26+ACID+Data+Models;Building+Immersive+Full-Stack+Web+Applications" alt="Typing SVG" />
-  </a>
-</div>
 
-<br/>
+\<!-- ==================== HEADER BANNER ==================== -->
 
-<!-- ==================== STATUS & SOCIAL BADGES ==================== -->
-<div align="center">
-  <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20ROLES%20%26%20COLLABS-10B981?style=for-the-badge&logo=statuspage&logoColor=white" alt="Open to Work" />
-  <img src="https://img.shields.io/badge/LOCATION-INDIA%20(REMOTE%20%2F%20RELOCATION)-6366F1?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
-</div>
+\<div align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,50:06B6D4,100:10B981&height=220&section=header&text=Bibek%20Kumar%20Jha&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20Data%20Analyst%20%C2%B7%20Python%20%26%20SQL&descAlignY=62&descSize=18&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:4F46E5,50:06B6D4,100:10B981\&height=220\&section=header\&text=Bibek%20Kumar%20Jha\&fontSize=50\&fontColor=ffffff\&fontAlignY=38\&desc=Aspiring%20Data%20Analyst%20%C2%B7%20Python%20%26%20SQL\&descAlignY=62\&descSize=18\&animation=fadeIn)" width="100%" alt="Header Banner"/>
+\</div>
 
-<br/>
+\<!-- ==================== ANIMATED TAGLINE ==================== -->
 
-<div align="center">
-  <a href="https://your-portfolio-url.com">
-    <img src="https://img.shields.io/badge/PORTFOLIO-BIBEK.DEV-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://github.com/your-github-username">
-    <img src="https://img.shields.io/badge/GITHUB-PROFILE-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://linkedin.com/in/your-linkedin-handle">
-    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:your-email@example.com">
-    <img src="https://img.shields.io/badge/EMAIL-GET%20IN%20TOUCH-EC4899?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</div>
+\<div align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=760&lines=Transforming+Raw+Data+into+Actionable+Insights;Exploring+Data+with+Python+%26+SQL;Building+Interactive+Dashboards+%26+Visualizations;Turning+Business+Questions+into+Data-Driven+Decisions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=18\&duration=3000\&pause=1000\&color=06B6D4\&center=true\&vCenter=true\&width=760\&lines=Transforming+Raw+Data+into+Actionable+Insights;Exploring+Data+with+Python+%26+SQL;Building+Interactive+Dashboards+%26+Visualizations;Turning+Business+Questions+into+Data-Driven+Decisions)" alt="Typing SVG"/>
+\</div>
 
-<br/>
+\<br/>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Rainbow Divider" />
+\<!-- ==================== STATUS ==================== -->
 
-<!-- ==================== PHILOSOPHY & HIGHLIGHTS ==================== -->
-## 🧠 Engineering Philosophy & Focus
+\<div align="center">
+&#x20; \<img src="[https://img.shields.io/badge/STATUS-OPEN%20TO%20DATA%20ANALYST%20ROLES-10B981?style=for-the-badge&logo=statuspage&logoColor=white](https://img.shields.io/badge/STATUS-OPEN%20TO%20DATA%20ANALYST%20ROLES-10B981?style=for-the-badge\&logo=statuspage\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/LOCATION-INDIA%20(REMOTE%20%2F%20RELOCATION)-6366F1?style=for-the-badge&logo=googlemaps&logoColor=white](https://img.shields.io/badge/LOCATION-INDIA%20\(REMOTE%20%2F%20RELOCATION\)-6366F1?style=for-the-badge\&logo=googlemaps\&logoColor=white)"/>
+\</div>
 
-> Engineering **high-concurrency backend architectures**, **resilient REST APIs**, and **immersive full-stack web applications**.  
-> I build real-world software by bridging **rigorous backend systems** with **responsive, accessible user interfaces**—focusing on clean data models, robust concurrency controls, and seamless full-stack workflows that scale without sacrificing clarity.
+\<br/>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⚙️ Backend Architecture</h3>
-      <img src="https://img.shields.io/badge/Concurrency_%26_Data_Integrity-4F46E5?style=flat-square" alt="Backend Focus" />
-      <br/><br/>
-      Distributed locking with <strong>Redis</strong>, atomic transactions in <strong>PostgreSQL</strong>, and clean <strong>REST API</strong> contract design built to handle high throughput without race conditions.
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎨 Full-Stack Interfaces</h3>
-      <img src="https://img.shields.io/badge/Type--Safe_%26_Accessible-06B6D4?style=flat-square" alt="Frontend Focus" />
-      <br/><br/>
-      Server-side rendering with <strong>Next.js</strong>, strict <strong>TypeScript</strong> schemas, semantic structure, and responsive UI engineering for smooth, reliable user experiences.
-    </td>
-  </tr>
-</table>
+\<div align="center">   \<a href="[https://github.com/Bibek-Jha344](https://github.com/Bibek-Jha344)">     \<img src="[https://img.shields.io/badge/GITHUB-PROFILE-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-PROFILE-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a>   \<a href="[https://linkedin.com/in/YOUR-LINKEDIN-HANDLE](https://linkedin.com/in/YOUR-LINKEDIN-HANDLE)">     \<img src="[https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a>   \<a href="mailto\:YOUR-EMAIL\@example.com">     \<img src="[https://img.shields.io/badge/EMAIL-GET%20IN%20TOUCH-EC4899?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-GET%20IN%20TOUCH-EC4899?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a> \</div>
 
-### ✨ Highlights at a Glance
+\<br/>
 
-<div align="center">
-  <img src="https://img.shields.io/badge/3%2B_Full--Stack_Systems-Shipped_End--to--End-8B5CF6?style=for-the-badge" alt="3+ Full-Stack Systems" />
-  <img src="https://img.shields.io/badge/Redis_Concurrency_Engine-TTL_Coordination_%26_Race_Safety-EF4444?style=for-the-badge&logo=redis&logoColor=white" alt="Redis Concurrency Engine" />
-  <img src="https://img.shields.io/badge/ACID_Relational_Schemas-Transactional_Consistency-0EA5E9?style=for-the-badge&logo=postgresql&logoColor=white" alt="ACID Schemas" />
-</div>
+\<img src="[https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)" width="100%"/>
 
-<br/>
+\<!-- ==================== ABOUT ME ==================== -->
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Rainbow Divider" />
+## 🧠 About Me
 
-<!-- ==================== TOOLKIT & ARCHITECTURE STACK ==================== -->
-## 🛠️ Toolkit & Architecture Stack
+Hello! I'm **Bibek Kumar Jha**, an aspiring Data Analyst passionate about transforming raw data into meaningful insights and supporting smarter business decisions.
 
-<table>
-  <tr>
-    <td width="22%"><strong>💻 Languages</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/JavaScript_(ES6%2B)-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/SQL-0284C7?style=for-the-badge&logo=databricks&logoColor=white" alt="SQL" />
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-      <br/>
-      <sub><em>Java focus: OOP, collections, multithreading, enterprise logic</em></sub>
-    </td>
-  </tr>
-  <tr>
-    <td><strong>⚡ Backend</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
-      <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" alt="Spring Security" />
-      <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
-      <img src="https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge&logo=openapiinitiative&logoColor=white" alt="REST APIs" />
-      <img src="https://img.shields.io/badge/JPA_%2F_Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" alt="JPA Hibernate" />
-      <img src="https://img.shields.io/badge/System_Design-6366F1?style=for-the-badge" alt="System Design" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>🎨 Frontend</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-      <img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React.js" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-      <img src="https://img.shields.io/badge/Accessibility-10B981?style=for-the-badge" alt="Accessibility" />
-      <img src="https://img.shields.io/badge/UI_Engineering-EC4899?style=for-the-badge" alt="UI Engineering" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>🗄️ Databases & Caching</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-      <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-      <img src="https://img.shields.io/badge/Prisma_ORM-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma ORM" />
-      <img src="https://img.shields.io/badge/Caching_Strategies-F59E0B?style=for-the-badge" alt="Caching Strategies" />
-      <br/>
-      <sub><em>Redis focus: caching, distributed locks, TTL coordination</em></sub>
-    </td>
-  </tr>
-  <tr>
-    <td><strong>🐳 Tools & DevOps</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-      <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-      <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven" />
-      <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-      <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge" alt="VS Code" />
-      <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>📐 Engineering Practices</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Concurrency_%26_Synchronization-7C3AED?style=for-the-badge" alt="Concurrency" />
-      <img src="https://img.shields.io/badge/Fault_Tolerance_%26_Reliability-059669?style=for-the-badge" alt="Fault Tolerance" />
-      <img src="https://img.shields.io/badge/Debugging_%26_Root--Cause_Analysis-EA580C?style=for-the-badge" alt="Debugging" />
-      <img src="https://img.shields.io/badge/Product_Architecture-2563EB?style=for-the-badge" alt="Product Architecture" />
-      <img src="https://img.shields.io/badge/Iterative_Delivery-DB2777?style=for-the-badge" alt="Iterative Delivery" />
-    </td>
-  </tr>
-</table>
+I am interested in exploring datasets, identifying patterns, analyzing trends, creating meaningful visualizations, and communicating insights through data-driven storytelling.
 
-<br/>
+- 📊 Interested in Data Analytics and Business Intelligence.
+- 🐍 Exploring Python for data analysis and automation.
+- 🗄️ Working with SQL and relational databases.
+- 📈 Interested in interactive dashboards and data visualization.
+- 🔍 Passionate about problem-solving and analytical thinking.
+- 🚀 Continuously learning and building practical projects.
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Rainbow Divider" />
+\<br/>
 
-<!-- ==================== CURRENTLY BUILDING ==================== -->
-## 🚀 Currently Building
+\<!-- ==================== ANALYTICS FOCUS ==================== -->
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h4>🌐 1. Distributed Systems Design</h4>
-      <img src="https://img.shields.io/badge/FOCUS-RESILIENCE-6366F1?style=flat-square" alt="Resilience" />
-      <br/><br/>
-      Refining resilient API patterns, message-driven workflows, and race-condition-safe booking logic for real-world products.
-    </td>
-    <td width="33%" valign="top">
-      <h4>⚡ 2. Developer Workflows</h4>
-      <img src="https://img.shields.io/badge/FOCUS-VELOCITY-06B6D4?style=flat-square" alt="Velocity" />
-      <br/><br/>
-      Improving observability, delivery pipelines, and frontend/backend integration patterns for faster product iteration.
-    </td>
-    <td width="33%" valign="top">
-      <h4>🛡️ 3. System Reliability</h4>
-      <img src="https://img.shields.io/badge/FOCUS-HIGH_TRUST-10B981?style=flat-square" alt="High Trust" />
-      <br/><br/>
-      Deepening concurrency controls, caching strategies, and robust relational schemas for high-trust production systems.
-    </td>
-  </tr>
-</table>
+## 🎯 Analytics Focus
 
-<br/>
+\<table>   \<tr>     \<td width="50%" valign="top">       \<h3>📊 Data Analysis\</h3>       \<img src="[https://img.shields.io/badge/DATA-EXPLORATION-4F46E5?style=flat-square](https://img.shields.io/badge/DATA-EXPLORATION-4F46E5?style=flat-square)"/>       \<br/>\<br/>       Exploring datasets, cleaning inconsistent data, identifying patterns, analyzing trends, and extracting actionable insights.     \</td>     \<td width="50%" valign="top">       \<h3>📈 Data Visualization\</h3>       \<img src="[https://img.shields.io/badge/INSIGHTS-VISUALIZATION-06B6D4?style=flat-square](https://img.shields.io/badge/INSIGHTS-VISUALIZATION-06B6D4?style=flat-square)"/>       \<br/>\<br/>       Creating meaningful charts, dashboards, reports, and visual stories to communicate complex information clearly.     \</td>   \</tr> \</table>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Rainbow Divider" />
+### ✨ Areas of Interest
 
-<!-- ==================== SELECTED WORK & PINNED HIGHLIGHTS ==================== -->
-## 🏆 Selected Work & Pinned Highlights
+\<div align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Exploratory_Data_Analysis-8B5CF6?style=for-the-badge](https://img.shields.io/badge/Exploratory_Data_Analysis-8B5CF6?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Data_Cleaning-06B6D4?style=for-the-badge](https://img.shields.io/badge/Data_Cleaning-06B6D4?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Business_Intelligence-0EA5E9?style=for-the-badge](https://img.shields.io/badge/Business_Intelligence-0EA5E9?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Data_Visualization-10B981?style=for-the-badge](https://img.shields.io/badge/Data_Visualization-10B981?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Statistical_Analysis-F59E0B?style=for-the-badge](https://img.shields.io/badge/Statistical_Analysis-F59E0B?style=for-the-badge)"/>
+\</div>
 
-> [!TIP]
-> Check my pinned repositories below for full architecture notes, database schemas, and live demos!
+\<br/>
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>🤖 Companion Unit 01</h3>
-      <img src="https://img.shields.io/badge/System_Simulator-Interactive-8B5CF6?style=flat-square" alt="System Simulator" />
-      <br/><br/>
-      Interactive systems exploration and simulation surface.
-      <br/><br/>
-      <a href="https://your-simulator-link.com">
-        <img src="https://img.shields.io/badge/LAUNCH_DEMO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Launch Demo" />
-      </a>
-    </td>
-    <td width="33%" valign="top">
-      <h3>🔒 High-Concurrency Booking</h3>
-      <img src="https://img.shields.io/badge/Spring_Boot-Redis-EF4444?style=flat-square" alt="Spring Boot Redis" />
-      <br/><br/>
-      Spring Boot + Redis distributed locking + PostgreSQL transactional integrity.
-      <br/><br/>
-      <a href="https://github.com/your-github-username/repo-1">
-        <img src="https://img.shields.io/badge/VIEW_REPO-10B981?style=for-the-badge&logo=github&logoColor=white" alt="View Repo 1" />
-      </a>
-    </td>
-    <td width="33%" valign="top">
-      <h3>🌐 Type-Safe Full-Stack App</h3>
-      <img src="https://img.shields.io/badge/Next.js-TypeScript-06B6D4?style=flat-square" alt="Next.js TypeScript" />
-      <br/><br/>
-      Next.js + TypeScript + Tailwind CSS paired with backend REST/persistence layers.
-      <br/><br/>
-      <a href="https://github.com/your-github-username/repo-2">
-        <img src="https://img.shields.io/badge/VIEW_REPO-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="View Repo 2" />
-      </a>
-    </td>
-  </tr>
-</table>
+\<img src="[https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)" width="100%"/>
 
-<br/>
+\<!-- ==================== TECH STACK ==================== -->
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Rainbow Divider" />
+## 🛠️ Technical Skills & Toolkit
 
-<!-- ==================== LET'S BUILD TOGETHER ==================== -->
-<div align="center">
-  <h2>🤝 Let's Build Together</h2>
-  <p>
-    I'm actively looking for <strong>Software Engineering roles</strong> (Java Backend, Microservices, Full-Stack) and <strong>technical collaborations</strong>.<br/>
-    Have an interesting problem to solve or a role in mind? Let's connect!
-  </p>
-  <br/>
-  <a href="https://your-portfolio-url.com">
-    <img src="https://img.shields.io/badge/VISIT_PORTFOLIO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://linkedin.com/in/your-linkedin-handle">
-    <img src="https://img.shields.io/badge/MESSAGE_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:your-email@example.com">
-    <img src="https://img.shields.io/badge/SEND_AN_EMAIL-EC4899?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</div>
+\<table>   \<tr>     \<td width="22%">\<strong>🐍 Programming\</strong>\</td>     \<td>       \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>       \<img src="[https://img.shields.io/badge/SQL-0284C7?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/SQL-0284C7?style=for-the-badge\&logo=postgresql\&logoColor=white)"/>       \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)"/>     \</td>   \</tr>   \<tr>     \<td>\<strong>📚 Python Libraries\</strong>\</td>     \<td>       \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>       \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>       \<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)"/>       \<img src="[https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)"/>     \</td>   \</tr>   \<tr>     \<td>\<strong>📊 Visualization\</strong>\</td>     \<td>       \<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)"/>       \<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)"/>     \</td>   \</tr>   \<tr>     \<td>\<strong>🗄️ Databases\</strong>\</td>     \<td>       \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/>       \<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)"/>     \</td>   \</tr>   \<tr>     \<td>\<strong>💻 Development Tools\</strong>\</td>     \<td>       \<img src="[https://img.shields.io/badge/Jupyter-](https://img.shields.io/badge/Jupyter-) F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>       \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)"/>       \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/>       \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>     \</td>   \</tr> \</table>
 
-<br/>
+\<br/>
 
-<!-- ==================== FOOTER BANNER ==================== -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,50:06B6D4,100:10B981&height=110&section=footer" width="100%" alt="Footer Wave" />
-</div>
+\<img src="[https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)" width="100%"/>
+
+\<!-- ==================== CURRENTLY LEARNING ==================== -->
+
+## 🚀 Currently Learning
+
+\<table>   \<tr>     \<td width="33%" valign="top">       \<h3>🐍 Python for Analytics\</h3>       \<img src="[https://img.shields.io/badge/FOCUS-DATA%20ANALYSIS-3776AB?style=flat-square](https://img.shields.io/badge/FOCUS-DATA%20ANALYSIS-3776AB?style=flat-square)"/>       \<br/>\<br/>       Strengthening Python fundamentals, Pandas, NumPy, data cleaning, and exploratory data analysis.     \</td>     \<td width="33%" valign="top">       \<h3>🗄️ SQL & Databases\</h3>       \<img src="[https://img.shields.io/badge/FOCUS-DATA%20QUERYING-0EA5E9?style=flat-square](https://img.shields.io/badge/FOCUS-DATA%20QUERYING-0EA5E9?style=flat-square)"/>       \<br/>\<br/>       Practicing joins, subqueries, aggregations, CTEs, window functions, and analytical queries.     \</td>     \<td width="33%" valign="top">       \<h3>📊 Business Intelligence\</h3>       \<img src="[https://img.shields.io/badge/FOCUS-DASHBOARDS-F2C811?style=flat-square](https://img.shields.io/badge/FOCUS-DASHBOARDS-F2C811?style=flat-square)"/>       \<br/>\<br/>       Learning Power BI, dashboard development, KPI tracking, and data storytelling.     \</td>   \</tr> \</table>
+
+\<br/>
+
+\<img src="[https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)" width="100%"/>
+
+\<!-- ==================== PROJECTS ==================== -->
+
+## 🏆 Selected Projects
+
+\<div align="center">
+
+&#x20; \<a href="[https://github.com/Bibek-Jha344/Taskflow](https://github.com/Bibek-Jha344/Taskflow)">
+&#x20;   \<img src="[https://img.shields.io/badge/TaskFlow-Project%20Repository-6366F1?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/TaskFlow-Project%20Repository-6366F1?style=for-the-badge\&logo=github\&logoColor=white)"/>
+&#x20; \</a>
+
+\</div>
+
+I'm continuously working on practical projects to strengthen my analytical, technical, and problem-solving skills.
+
+**My upcoming analytics portfolio projects:**
+
+- 📊 Exploratory Data Analysis using Python.
+- 🗄️ SQL Business Data Analysis.
+- 📈 Interactive Power BI Sales Dashboard.
+- 🛒 Customer Behaviour and Revenue Analysis.
+
+\<br/>
+
+\<img src="[https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)" width="100%"/>
+
+\<!-- ==================== GITHUB STATS ==================== -->
+
+## 📈 GitHub Statistics
+
+\<div align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Bibek-Jha344&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Bibek-Jha344\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" height="165" alt="GitHub Stats"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Bibek-Jha344&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Bibek-Jha344\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" alt="Top Languages"/> \</div>
+
+\<div align="center">   \<img src="[https://streak-stats.demolab.com?user=Bibek-Jha344&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Bibek-Jha344\&theme=tokyonight\&hide_border=true)" width="70%" alt="GitHub Streak"/> \</div>
+
+\<br/>
+
+\<img src="[https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)" width="100%"/>
+
+\<!-- ==================== CONNECT ==================== -->
+
+\<div align="center">
+
+## 🤝 Let's Connect
+
+I'm actively looking for **Data Analyst opportunities**, internships, and opportunities to collaborate on data-driven projects.
+
+Let's connect, share ideas, and turn data into meaningful insights!
+
+\<br/>
+
+\<a href="[https://github.com/Bibek-Jha344](https://github.com/Bibek-Jha344)">   \<img src="[https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="[https://linkedin.com/in/YOUR-LINKEDIN-HANDLE](https://linkedin.com/in/YOUR-LINKEDIN-HANDLE)">   \<img src="[https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a> \<a href="mailto\:YOUR-EMAIL\@example.com">   \<img src="[https://img.shields.io/badge/EMAIL-CONTACT-EC4899?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-CONTACT-EC4899?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
+
+\</div>
+
+\<!-- ==================== FOOTER ==================== -->
+
+\<div align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,50:06B6D4,100:10B981&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:4F46E5,50:06B6D4,100:10B981\&height=110\&section=footer)" width="100%" alt="Footer Wave"/>
+\</div>
