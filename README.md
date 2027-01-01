@@ -10,6 +10,9 @@
   <a href="https://github.com/Bibek-Jha344">
     <img src="https://img.shields.io/badge/GitHub-Bibek--Jha344-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub profile"/>
   </a>
+  <a href="https://www.linkedin.com/in/bibek-kumar-jha-5583b841b/">
+    <img src="https://img.shields.io/badge/LinkedIn-Bibek_Kumar_Jha-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn profile"/>
+  </a>
   <img src="https://komarev.com/ghpvc/?username=Bibek-Jha344&amp;style=for-the-badge&amp;color=0e75b6&amp;label=PROFILE+VIEWS" alt="Profile views"/>
 </div>
 
@@ -97,6 +100,9 @@ I am actively looking for **Data Analyst opportunities**, internships, and oppor
 <div align="center">
   <a href="https://github.com/Bibek-Jha344">
     <img src="https://img.shields.io/badge/GitHub-Bibek--Jha344-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub profile"/>
+  </a>
+  <a href="https://www.linkedin.com/in/bibek-kumar-jha-5583b841b/">
+    <img src="https://img.shields.io/badge/LinkedIn-Bibek_Kumar_Jha-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn profile"/>
   </a>
 </div>
 
