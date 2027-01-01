@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#58a6ff"/>
+      <stop offset="1" stop-color="#1f6feb"/>
+    </linearGradient>
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#bc8cff"/>
+      <stop offset="1" stop-color="#8957e5"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#56d364"/>
+      <stop offset="1" stop-color="#2ea043"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffa657"/>
+      <stop offset="1" stop-color="#d29922"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#000" flood-opacity=".55"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="620" rx="24" fill="url(#bg)"/>
+  <text x="600" y="58" text-anchor="middle" fill="#f0f6fc" font-family="Segoe UI,Arial" font-size="30" font-weight="700">3D Project Architecture Map</text>
+  <text x="600" y="92" text-anchor="middle" fill="#8b949e" font-family="Segoe UI,Arial" font-size="17">Data Analytics · AI SaaS · Full-Stack Web · Healthcare</text>
+  <g font-family="Segoe UI,Arial" text-anchor="middle" filter="url(#shadow)">
+    <g transform="translate(155 255)">
+      <polygon points="0,-95 115,-40 115,82 0,135 -115,82 -115,-40" fill="#0d419d"/>
+      <polygon points="0,-95 115,-40 0,15 -115,-40" fill="url(#blue)"/>
+      <polygon points="0,15 115,-40 115,82 0,135" fill="#1f6feb"/>
+      <polygon points="-115,-40 0,15 0,135 -115,82" fill="#388bfd"/>
+      <text y="-45" fill="#fff" font-size="22" font-weight="700">DATA</text>
+      <text y="-16" fill="#fff" font-size="15">Python · SQL</text>
+      <text y="28" fill="#d8e7ff" font-size="14">Clean · Analyze</text>
+      <text y="52" fill="#d8e7ff" font-size="14">Model · Report</text>
+    </g>
+    <g transform="translate(440 255)">
+      <polygon points="0,-95 115,-40 115,82 0,135 -115,82 -115,-40" fill="#553098"/>
+      <polygon points="0,-95 115,-40 0,15 -115,-40" fill="url(#purple)"/>
+      <polygon points="0,15 115,-40 115,82 0,135" fill="#8957e5"/>
+      <polygon points="-115,-40 0,15 0,135 -115,82" fill="#a371f7"/>
+      <text y="-45" fill="#fff" font-size="22" font-weight="700">AI SaaS</text>
+      <text y="-16" fill="#fff" font-size="15">React · Java</text>
+      <text y="28" fill="#eee4ff" font-size="14">RAG · Tickets</text>
+      <text y="52" fill="#eee4ff" font-size="14">PostgreSQL</text>
+    </g>
+    <g transform="translate(760 255)">
+      <polygon points="0,-95 115,-40 115,82 0,135 -115,82 -115,-40" fill="#196c2e"/>
+      <polygon points="0,-95 115,-40 0,15 -115,-40" fill="url(#green)"/>
+      <polygon points="0,15 115,-40 115,82 0,135" fill="#2ea043"/>
+      <polygon points="-115,-40 0,15 0,135 -115,82" fill="#3fb950"/>
+      <text y="-45" fill="#fff" font-size="22" font-weight="700">FULL-STACK</text>
+      <text y="-16" fill="#fff" font-size="15">Next.js · TypeScript</text>
+      <text y="28" fill="#d8ffe1" font-size="14">Prisma · APIs</text>
+      <text y="52" fill="#d8ffe1" font-size="14">PostgreSQL · Redis</text>
+    </g>
+    <g transform="translate(1045 255)">
+      <polygon points="0,-95 115,-40 115,82 0,135 -115,82 -115,-40" fill="#9e6a03"/>
+      <polygon points="0,-95 115,-40 0,15 -115,-40" fill="url(#orange)"/>
+      <polygon points="0,15 115,-40 115,82 0,135" fill="#d29922"/>
+      <polygon points="-115,-40 0,15 0,135 -115,82" fill="#e3b341"/>
+      <text y="-45" fill="#fff" font-size="22" font-weight="700">HEALTH</text>
+      <text y="-16" fill="#fff" font-size="15">Node · Express</text>
+      <text y="28" fill="#fff2d5" font-size="14">Appointments</text>
+      <text y="52" fill="#fff2d5" font-size="14">Recovery Tracking</text>
+    </g>
+  </g>
+  <g stroke="#30363d" stroke-width="3" fill="none">
+    <path d="M270 255 L325 255"/>
+    <path d="M555 255 L645 255"/>
+    <path d="M875 255 L930 255"/>
+  </g>
+  <g fill="#8b949e" font-family="Segoe UI,Arial" font-size="14" text-anchor="middle">
+    <text x="298" y="242">INSIGHT</text>
+    <text x="600" y="242">AUTOMATE</text>
+    <text x="902" y="242">PERSIST</text>
+  </g>
+  <text x="600" y="555" text-anchor="middle" fill="#8b949e" font-family="Segoe UI,Arial" font-size="16">Each project is structured around a clear flow: user interface → business logic → data storage → insight or automation</text>
+</svg>

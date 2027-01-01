@@ -65,16 +65,85 @@ I am learning to explore datasets, clean inconsistent information, identify patt
 
 ---
 
-## 🏆 Projects
+## 🏆 Project Showcase
 
-I am continuously building practical projects to strengthen my analytical, technical, and problem-solving skills.
+The projects below are based on the repositories currently published on my GitHub account. Live previews use the verified public deployments; projects without a public deployment link to their source repository instead.
 
-My upcoming portfolio projects include:
+### 🌐 Live Project Screens
 
-- 📊 Exploratory Data Analysis with Python
-- 🗄️ SQL Business Data Analysis
-- 📈 Interactive Power BI Sales Dashboard
-- 🛒 Customer Behaviour and Revenue Analysis
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>ResolveAI</h3>
+      <img src="https://image.thum.io/get/width/1200/crop/800/noanimate/https://resolveai-alpha-weld.vercel.app" width="100%" alt="ResolveAI live screen"/>
+      <p>Enterprise AI customer-support SaaS with RAG, ticket automation, support-agent tools, and grounded internal documentation.</p>
+      <p><strong>Stack:</strong> React · TypeScript · Java · Spring Boot · PostgreSQL · pgvector</p>
+      <a href="https://resolveai-alpha-weld.vercel.app">Live Demo</a> · <a href="https://github.com/Bibek-Jha344/ResolveAi">Repository</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Hotel Booking System</h3>
+      <img src="https://image.thum.io/get/width/1200/crop/800/noanimate/https://hotel-booking-system-beta-eight.vercel.app" width="100%" alt="Hotel booking live screen"/>
+      <p>Production-grade Nepal hospitality platform with luxury resort discovery, concurrency-safe reservations, RBAC, and analytics.</p>
+      <p><strong>Stack:</strong> Next.js · TypeScript · Prisma · PostgreSQL · Redis</p>
+      <a href="https://hotel-booking-system-beta-eight.vercel.app">Live Demo</a> · <a href="https://github.com/Bibek-Jha344/Hotel-booking-system">Repository</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>DriveRent</h3>
+      <img src="https://image.thum.io/get/width/1200/crop/800/noanimate/https://drive-rent-ivory.vercel.app" width="100%" alt="DriveRent live screen"/>
+      <p>Full-stack car rental platform with secure authentication, booking conflict prevention, payments, reviews, maintenance, notifications, and reporting.</p>
+      <p><strong>Stack:</strong> Next.js · TypeScript · Prisma · PostgreSQL · Tailwind CSS</p>
+      <a href="https://drive-rent-ivory.vercel.app">Live Demo</a> · <a href="https://github.com/Bibek-Jha344/DriveRent">Repository</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>WorkSphere</h3>
+      <img src="https://image.thum.io/get/width/1200/crop/800/noanimate/https://worksphere-employee-management-syst-seven.vercel.app" width="100%" alt="WorkSphere live screen"/>
+      <p>Employee management system with attendance, leave, payroll, performance, RBAC, dashboards, and reporting.</p>
+      <p><strong>Stack:</strong> Next.js · TypeScript · Prisma · PostgreSQL · Tailwind CSS</p>
+      <a href="https://worksphere-employee-management-syst-seven.vercel.app">Live Demo</a> · <a href="https://github.com/Bibek-Jha344/worksphere-employee-management-system">Repository</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>MEDISAFE</h3>
+      <img src="https://image.thum.io/get/width/1200/crop/800/noanimate/https://medisafe-beryl.vercel.app" width="100%" alt="MEDISAFE live screen"/>
+      <p>Healthcare web app with symptom-based doctor recommendations, appointment booking, prescriptions, physiotherapy guidance, and recovery tracking.</p>
+      <p><strong>Stack:</strong> Node.js · Express.js · JavaScript · MongoDB-ready schema</p>
+      <a href="https://medisafe-beryl.vercel.app">Live Demo</a> · <a href="https://github.com/Bibek-Jha344/Medisafe">Repository</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Supply Chain Delivery Optimization</h3>
+      <img src="https://image.thum.io/get/width/1200/crop/800/noanimate/https://supply-chain-delivery-optimization.vercel.app" width="100%" alt="Supply chain live screen"/>
+      <p>Operational analysis of 25,000+ last-mile deliveries across Indian metro hubs, with SLA breach root-cause analysis and automated reporting.</p>
+      <p><strong>Stack:</strong> Python · Pandas · SQL · Excel reporting · HTML</p>
+      <a href="https://supply-chain-delivery-optimization.vercel.app">Live Demo</a> · <a href="https://github.com/Bibek-Jha344/supply-chain-delivery-optimization">Repository</a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>Marketing A/B Testing & ROI</h3>
+      <img src="https://image.thum.io/get/width/1200/crop/800/noanimate/https://marketing-ab-testing-roi.vercel.app" width="100%" alt="Marketing A/B testing live screen"/>
+      <p>SQL and Python analytics pipeline for e-commerce transactions, campaign testing, customer behavior, and marketing ROI reporting.</p>
+      <p><strong>Stack:</strong> Python · SQL · Pandas · Analytics · BI reporting</p>
+      <a href="https://marketing-ab-testing-roi.vercel.app">Live Demo</a> · <a href="https://github.com/Bibek-Jha344/marketing-ab-testing-roi">Repository</a>
+    </td>
+  </tr>
+</table>
+
+### 🧊 3D Project Architecture Map
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Bibek-Jha344/Bibek-Jha344/main/assets/project-architecture.svg" width="100%" alt="3D project architecture map"/>
+</div>
+
+### 📦 Other Published Projects
+
+| Project | What It Builds | Architecture / Stack | Links |
+| --- | --- | --- | --- |
+| **TaskFlow** | Role-based team and task management portal | React · TypeScript · Tailwind CSS · FastAPI · MySQL · Docker · Kubernetes | [Repository](https://github.com/Bibek-Jha344/Taskflow) |
+| **Spendwise** | Personal finance and expense analytics dashboard with budgets, alerts, charts, and CSV exports | React · TypeScript · FastAPI · MySQL · Docker · Kubernetes | [Repository](https://github.com/Bibek-Jha344/Spendwise) |
+| **E-commerce Churn & RFM Analysis** | 15,000+ transaction SQL/Python pipeline for return drivers, RFM segmentation, and BI reporting | Python · SQL · Pandas · RFM modeling · BI | [Repository](https://github.com/Bibek-Jha344/ecommerce-churn-rfm-analysis) |
 
 <div align="center">
   <a href="https://github.com/Bibek-Jha344?tab=repositories">
