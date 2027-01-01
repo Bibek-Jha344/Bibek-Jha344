@@ -73,14 +73,7 @@ The projects below are based on the repositories currently published on my GitHu
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>ResolveAI</h3>
-      <img src="https://image.thum.io/get/width/1200/crop/800/noanimate/https://resolveai-alpha-weld.vercel.app" width="100%" alt="ResolveAI live screen"/>
-      <p>Enterprise AI customer-support SaaS with RAG, ticket automation, support-agent tools, and grounded internal documentation.</p>
-      <p><strong>Stack:</strong> React · TypeScript · Java · Spring Boot · PostgreSQL · pgvector</p>
-      <a href="https://resolveai-alpha-weld.vercel.app">Live Demo</a> · <a href="https://github.com/Bibek-Jha344/ResolveAi">Repository</a>
-    </td>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <h3>Hotel Booking System</h3>
       <img src="https://image.thum.io/get/width/1200/crop/800/noanimate/https://hotel-booking-system-beta-eight.vercel.app" width="100%" alt="Hotel booking live screen"/>
       <p>Production-grade Nepal hospitality platform with luxury resort discovery, concurrency-safe reservations, RBAC, and analytics.</p>
