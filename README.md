@@ -82,14 +82,7 @@ The projects below are based on the repositories currently published on my GitHu
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3>DriveRent</h3>
-      <img src="https://image.thum.io/get/width/1200/crop/800/noanimate/https://drive-rent-ivory.vercel.app" width="100%" alt="DriveRent live screen"/>
-      <p>Full-stack car rental platform with secure authentication, booking conflict prevention, payments, reviews, maintenance, notifications, and reporting.</p>
-      <p><strong>Stack:</strong> Next.js · TypeScript · Prisma · PostgreSQL · Tailwind CSS</p>
-      <a href="https://drive-rent-ivory.vercel.app">Live Demo</a> · <a href="https://github.com/Bibek-Jha344/DriveRent">Repository</a>
-    </td>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <h3>WorkSphere</h3>
       <img src="https://image.thum.io/get/width/1200/crop/800/noanimate/https://worksphere-employee-management-syst-seven.vercel.app" width="100%" alt="WorkSphere live screen"/>
       <p>Employee management system with attendance, leave, payroll, performance, RBAC, dashboards, and reporting.</p>
