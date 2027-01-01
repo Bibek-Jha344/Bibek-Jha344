@@ -1,237 +1,105 @@
-<!-- ==================== HEADER BANNER ==================== -->
-
 <div align="center">
-  <img src="https://vercel.app" width="100%" alt="Header Banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f2027,50:203a43,100:2c5364&amp;height=190&amp;section=header&amp;text=Bibek%20Kumar%20Jha&amp;fontSize=42&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=38" width="100%" alt="Bibek Kumar Jha header"/>
 </div>
 
-<!-- ==================== ANIMATED TAGLINE ==================== -->
-
 <div align="center">
-  <img src="https://demolab.com" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=24&amp;pause=1000&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Aspiring+Data+Analyst;Turning+Raw+Data+Into+Insights;Python+%7C+SQL+%7C+Power+BI;Learning+By+Building+Projects" alt="Typing introduction"/>
 </div>
 
-<br/>
-
-<!-- ==================== STATUS ==================== -->
-
 <div align="center">
-  <img src="https://shields.io"/>
-  <img src="https://shields.io"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <a href="https://github.com">
-    <img src="https://shields.io"/>
+  <a href="https://github.com/Bibek-Jha344">
+    <img src="https://img.shields.io/badge/GitHub-Bibek--Jha344-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub profile"/>
   </a>
-  <a href="https://linkedin.com">
-    <img src="https://shields.io"/>
-  </a>
-  <a href="mailto:YOUR-EMAIL@example.com">
-    <img src="https://shields.io"/>
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=Bibek-Jha344&amp;style=for-the-badge&amp;color=0e75b6&amp;label=PROFILE+VIEWS" alt="Profile views"/>
 </div>
 
-<br/>
+---
 
-<img src="https://githubusercontent.com" width="100%"/>
+## 👋 About Me
 
-<!-- ==================== ABOUT ME ==================== -->
+Hello! I'm **Bibek Kumar Jha**, an aspiring Data Analyst who enjoys turning raw data into clear, useful insights.
 
-## 🧠 About Me
+I am learning to explore datasets, clean inconsistent information, identify patterns, create visualizations, and communicate findings through data-driven storytelling.
 
-Hello! I'm **Bibek Kumar Jha**, an aspiring Data Analyst passionate about transforming raw data into meaningful insights and supporting smarter business decisions.
+- 📊 Focused on Data Analytics and Business Intelligence
+- 🐍 Learning Python for data analysis and automation
+- 🗄️ Practicing SQL and relational databases
+- 📈 Building dashboards and meaningful visualizations
+- 🔍 Interested in problem-solving and analytical thinking
+- 🚀 Continuously learning through practical projects
 
-I am interested in exploring datasets, identifying patterns, analyzing trends, creating meaningful visualizations, and communicating insights through data-driven storytelling.
-
-- 📊 Interested in Data Analytics and Business Intelligence.
-- 🐍 Exploring Python for data analysis and automation.
-- 🗄️ Working with SQL and relational databases.
-- 📈 Interested in interactive dashboards and data visualization.
-- 🔍 Passionate about problem-solving and analytical thinking.
-- 🚀 Continuously learning and building practical projects.
-
-<br/>
-
-<!-- ==================== ANALYTICS FOCUS ==================== -->
+---
 
 ## 🎯 Analytics Focus
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📊 Data Analysis</h3>
-      <img src="https://shields.io"/>
-      <br/><br/>
-      Exploring datasets, cleaning inconsistent data, identifying patterns, analyzing trends, and extracting actionable insights.
-    </td>
-    <td width="50%" valign="top">
-      <h3>📈 Data Visualization</h3>
-      <img src="https://shields.io"/>
-      <br/><br/>
-      Creating meaningful charts, dashboards, reports, and visual stories to communicate complex information clearly.
-    </td>
-  </tr>
-</table>
+| Data Analysis | Data Visualization |
+| --- | --- |
+| Exploring datasets, cleaning inconsistent data, identifying patterns, analyzing trends, and extracting actionable insights. | Creating clear charts, dashboards, reports, and visual stories that make complex information easier to understand. |
 
-### ✨ Areas of Interest
+### Areas of Interest
 
-<div align="center">
-  <img src="https://shields.io"/>
-  <img src="https://shields.io"/>
-  <img src="https://shields.io"/>
-  <img src="https://shields.io"/>
-  <img src="https://shields.io"/>
-</div>
+`Data Cleaning` · `Exploratory Data Analysis` · `SQL Analysis` · `Dashboard Design` · `Business Intelligence` · `Data Storytelling`
 
-<br/>
-
-<img src="https://githubusercontent.com" width="100%"/>
-
-<!-- ==================== TECH STACK ==================== -->
+---
 
 ## 🛠️ Technical Skills & Toolkit
 
-<table>
-  <tr>
-    <td width="22%"><strong>🐍 Programming</strong></td>
-    <td>
-      <img src="https://shields.io"/>
-      <img src="https://shields.io"/>
-      <img src="https://shields.io"/>
-    </td>
-  </tr>
-  <tr>
-    <td><strong>📚 Python Libraries</strong></td>
-    <td>
-      <img src="https://shields.io"/>
-      <img src="https://shields.io"/>
-      <img src="https://shields.io"/>
-      <img src="https://shields.io"/>
-    </td>
-  </tr>
-  <tr>
-    <td><strong>📊 Visualization</strong></td>
-    <td>
-      <img src="https://shields.io"/>
-      <img src="https://shields.io"/>
-    </td>
-  </tr>
-  <tr>
-    <td><strong>🗄️ Databases</strong></td>
-    <td>
-      <img src="https://shields.io"/>
-      <img src="https://shields.io"/>
-    </td>
-  </tr>
-  <tr>
-    <td><strong>💻 Development Tools</strong></td>
-    <td>
-      <img src="https://shields.io"/>
-      <img src="https://shields.io"/>
-      <img src="https://shields.io"/>
-      <img src="https://shields.io"/>
-    </td>
-  </tr>
-</table>
+| Area | Skills |
+| --- | --- |
+| Programming | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&amp;logo=postgresql&amp;logoColor=white) |
+| Python Libraries | ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&amp;logo=pandas&amp;logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&amp;logo=numpy&amp;logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&amp;logo=plotly&amp;logoColor=white) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square) |
+| Visualization | ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&amp;logo=powerbi&amp;logoColor=black) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&amp;logo=microsoft-excel&amp;logoColor=white) |
+| Databases | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white) |
+| Development Tools | ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&amp;logo=visualstudiocode&amp;logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&amp;logo=jupyter&amp;logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white) |
 
-<br/>
-
-<img src="https://githubusercontent.com" width="100%"/>
-
-<!-- ==================== CURRENTLY LEARNING ==================== -->
+---
 
 ## 🚀 Currently Learning
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>🐍 Python for Analytics</h3>
-      <img src="https://shields.io"/>
-      <br/><br/>
-      Strengthening Python fundamentals, Pandas, NumPy, data cleaning, and exploratory data analysis.
-    </td>
-    <td width="33%" valign="top">
-      <h3>🗄️ SQL & Databases</h3>
-      <img src="https://shields.io"/>
-      <br/><br/>
-      Practicing joins, subqueries, aggregations, CTEs, window functions, and analytical queries.
-    </td>
-    <td width="33%" valign="top">
-      <h3>📊 Business Intelligence</h3>
-      <img src="https://shields.io"/>
-      <br/><br/>
-      Learning Power BI, dashboard development, KPI tracking, and data storytelling.
-    </td>
-  </tr>
-</table>
+- 🐍 **Python for Analytics:** Python fundamentals, Pandas, NumPy, data cleaning, and exploratory data analysis
+- 🗄️ **SQL & Databases:** Joins, subqueries, aggregations, CTEs, window functions, and analytical queries
+- 📊 **Business Intelligence:** Power BI, dashboard development, KPI tracking, and data storytelling
 
-<br/>
+---
 
-<img src="https://githubusercontent.com" width="100%"/>
+## 🏆 Projects
 
-<!-- ==================== PROJECTS ==================== -->
+I am continuously building practical projects to strengthen my analytical, technical, and problem-solving skills.
 
-## 🏆 Selected Projects
+My upcoming portfolio projects include:
+
+- 📊 Exploratory Data Analysis with Python
+- 🗄️ SQL Business Data Analysis
+- 📈 Interactive Power BI Sales Dashboard
+- 🛒 Customer Behaviour and Revenue Analysis
 
 <div align="center">
-  <a href="https://github.com">
-    <img src="https://shields.io"/>
+  <a href="https://github.com/Bibek-Jha344?tab=repositories">
+    <img src="https://img.shields.io/badge/View_All_Repositories-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View repositories"/>
   </a>
 </div>
 
-I'm continuously working on practical projects to strengthen my analytical, technical, and problem-solving skills.
-
-**My upcoming analytics portfolio projects:**
-
-- 📊 Exploratory Data Analysis using Python.
-- 🗄️ SQL Business Data Analysis.
-- 📈 Interactive Power BI Sales Dashboard.
-- 🛒 Customer Behaviour and Revenue Analysis.
-
-<br/>
-
-<img src="https://githubusercontent.com" width="100%"/>
-
-<!-- ==================== GITHUB STATS ==================== -->
+---
 
 ## 📈 GitHub Statistics
 
 <div align="center">
-  <img src="https://vercel.app" height="165" alt="GitHub Stats"/>
-  <img src="https://vercel.app" height="165" alt="Top Languages"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Bibek-Jha344&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true" height="165" alt="GitHub statistics"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bibek-Jha344&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;langs_count=8" height="165" alt="Top languages"/>
 </div>
 
-<div align="center">
-  <img src="https://demolab.com" width="70%" alt="GitHub Streak"/>
-</div>
-
-<br/>
-
-<img src="https://githubusercontent.com" width="100%"/>
-
-<!-- ==================== CONNECT ==================== -->
-
-<div align="center">
+---
 
 ## 🤝 Let's Connect
 
-I'm actively looking for **Data Analyst opportunities**, internships, and opportunities to collaborate on data-driven projects.
+I am actively looking for **Data Analyst opportunities**, internships, and opportunities to collaborate on data-driven projects.
 
-Let's connect, share ideas, and turn data into meaningful insights!
-
-<br/>
-
-<a href="https://github.com">
-  <img src="https://shields.io"/>
-</a>
-<a href="https://linkedin.com">
-  <img src="https://shields.io"/>
-</a>
-<a href="mailto:YOUR-EMAIL@example.com">
-  <img src="https://shields.io"/>
-</a>
-
+<div align="center">
+  <a href="https://github.com/Bibek-Jha344">
+    <img src="https://img.shields.io/badge/GitHub-Bibek--Jha344-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub profile"/>
+  </a>
 </div>
 
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f2027,50:203a43,100:2c5364&amp;height=110&amp;section=footer" width="100%" alt="Footer"/>
+</div>
